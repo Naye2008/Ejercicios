@@ -92,7 +92,8 @@
   </div>
 
   <script>
-    const archivosJS = ['ejercicio1.js', 'ejercicio2.js', 'ejercicio3.js', 'ejercicio4.js', 'ejercicio5.js', 'ejercicio6.js'];
+    // CORRECCIÓN APLICADA: Los nombres de los archivos inician con mayúscula para coincidir con la carpeta.
+    const archivosJS = ['Ejercicio1.js', 'Ejercicio2.js', 'Ejercicio3.js', 'Ejercicio4.js', 'Ejercicio5.js', 'Ejercicio6.js'];
     const idsPre = ['e1','e2','e3','e4','e5','e6'];
 
     // Mostrar el contenido de cada archivo en su <pre>
@@ -103,7 +104,7 @@
           document.getElementById(idsPre[index]).textContent = data;
         })
         .catch(err => {
-          document.getElementById(idsPre[index]).textContent = 'Error al cargar el archivo: ' + archivo;
+          document.getElementById(idsPre[index]).textContent = 'Error al cargar el archivo: ' + archivo + '. Verifica el nombre o la ruta.';
         });
     });
 
